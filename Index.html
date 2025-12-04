@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ethiopia — History & Story</title>
+  <meta name="description" content="A beautiful personal website about Ethiopia's history — timeline, important figures, places and resources." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071026;
+      --card:#0f1724;
+      --accent:#d97706; /* warm gold */
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#e8eef6;background:linear-gradient(180deg,#071026 0%, #081428 60%);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;overflow:hidden;flex:0 0 56px;background:linear-gradient(135deg,#b45309,#f59e0b)}
+    .logo img{width:100%;height:100%;object-fit:cover}
+    h1{font-family:Merriweather, serif;font-weight:700;margin:0;font-size:22px}
+    .tag{color:var(--muted);font-size:13px}
+
+    nav{display:flex;gap:12px}
+    nav a{padding:8px 12px;border-radius:10px;background:transparent;color:var(--muted);text-decoration:none;font-weight:600}
+    nav a.cta{background:linear-gradient(90deg,var(--accent),#fbbf24);color:#071026}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:stretch}
+    .card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+
+    .intro h2{font-size:28px;margin:0 0 8px}
+    .intro p{color:var(--muted);line-height:1.6}
+
+    .hero-visual{position:relative;overflow:hidden;border-radius:12px}
+    .hero-visual img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero-visual .overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(7,16,38,0.8));display:flex;align-items:flex-end;padding:18px;color:white}
+
+    .controls{display:flex;gap:10px;margin-top:12px}
+    .btn{padding:10px 14px;border-radius:10px;background:var(--glass);border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+
+    /* timeline */
+    .timeline{margin-top:28px}
+    .timeline-item{display:flex;gap:18px;padding:18px;background:linear-gradient(180deg,rgba(255,255,255,0.012),transparent);border-radius:12px;margin-bottom:12px;align-items:center}
+    .timeline-item .year{width:86px;font-weight:700;color:var(--accent);font-family:Merriweather}
+    .timeline-item .meta{color:var(--muted)}
+
+    /* figures */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .figure-card{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.02)}
+    .figure-card h3{margin:6px 0 4px;font-size:16px}
+    .figure-card p{margin:0;color:var(--muted);font-size:14px}
+
+    /* gallery */
+    .gallery{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+    .gallery img{width:calc(33.333% - 6.6px);border-radius:10px;object-fit:cover}
+
+    footer{margin-top:32px;padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .hero-visual{height:320px}
+      .gallery img{width:calc(50% - 6px)}
+    }
+
+    /* subtle animations */
+    .fade-in{opacity:0;transform:translateY(8px);animation:fadeIn 780ms ease forwards}
+    @keyframes fadeIn{to{opacity:1;transform:none}}
+
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&s=123456" alt="Ethiopia pattern"/>
+        </div>
+        <div>
+          <h1>My Ethiopia — History & Story</h1>
+          <div class="tag">Personal project • history • culture</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#figures">Figures</a>
+        <a href="#gallery">Gallery</a>
+        <a class="cta" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="card intro fade-in">
+        <h2>Welcome — Ethiopia through time</h2>
+        <p>This website is a personal, beautifully-designed showcase of Ethiopia's long and rich history. It highlights major eras, key figures, and memorable places — perfect for a school project or to introduce friends and teachers to important moments.</p>
+        <div class="controls">
+          <button class="btn" id="playTimeline">Play timeline</button>
+          <button class="btn" id="toggleTheme">Toggle accent</button>
+        </div>
+
+        <div id="about" class="card" style="margin-top:18px">
+          <h3 style="margin-top:0">Brief overview</h3>
+          <p class="small">Ethiopia has one of the longest recorded histories in Africa: from ancient Aksum, its medieval Christian kingdoms, to resisting colonialism and modern cultural developments. Below you'll find a short timeline, profiles of important leaders and heroes, and photos of notable sites like Lalibela and Aksum.</p>
+        </div>
+      </section>
+
+      <aside class="hero-visual card fade-in">
+        <img src="https://images.unsplash.com/photo-1506084868230-bb9d95c24759?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcdef" alt="Lalibela rock-hewn church"/>
+        <div class="overlay">
+          <div>
+            <div style="font-weight:700">Lalibela • Rock-hewn Churches</div>
+            <div class="small" style="color:var(--muted)">One of Ethiopia's most famous historic sites.</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="timeline" class="timeline">
+      <h2 style="margin-bottom:6px">Key timeline</h2>
+      <p class="small" style="margin-top:0;color:var(--muted)">A compact timeline: click "Play timeline" to auto-scroll through the items.</p>
+
+      <div id="timelineList">
+        <!-- timeline items inserted by JavaScript for interactivity -->
+      </div>
+    </section>
+
+    <section id="figures" style="margin-top:18px">
+      <h2>Important figures</h2>
+      <div class="grid">
+        <article class="figure-card">
+          <h3>King Ezana (Aksum)</h3>
+          <p class="small">Ruled Aksum in the 4th century — adopted Christianity as state religion and expanded trade.</p>
+        </article>
+        <article class="figure-card">
+          <h3>Emperor Menelik II</h3>
+          <p class="small">Late 19th–early 20th century — modernized Ethiopia and led victory at Adwa (1896) against Italy.</p>
+        </article>
+        <article class="figure-card">
+          <h3>Empress Zewditu</h3>
+          <p class="small">Ruler during early 20th century — first woman to rule Ethiopia in modern era.</p>
+        </article>
+        <article class="figure-card">
+          <h3>Haile Selassie</h3>
+          <p class="small">Emperor 1930–1974 — international figure, led Ethiopia through global diplomacy and modernization efforts.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 style="margin-top:18px">Gallery</h2>
+      <div class="gallery card" style="padding:12px">
+        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=111111" alt="Aksum obelisk"/>
+        <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=222222" alt="Ethiopian highlands"/>
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=333333" alt="Traditional coffee ceremony"/>
+      </div>
+    </section>
+
+    <section id="resources" style="margin-top:18px">
+      <h2>Resources & Further Reading</h2>
+      <div class="card small" style="padding:14px">
+        <ul>
+          <li>Short books and encyclopedias about Aksum, Lalibela, and modern Ethiopia — check library or school resources.</li>
+          <li>Visit museums or local history centers to see artifacts and learn primary sources.</li>
+          <li>Use images with proper credit when you turn this project in — ask your teacher if they want citations in a separate page.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <h2>Contact</h2>
+      <div class="card" style="display:flex;gap:12px;align-items:center">
+        <div>
+          <div style="font-weight:700">Your name</div>
+          <div class="small" style="color:var(--muted)">Student • History project</div>
+        </div>
+        <div style="margin-left:auto;color:var(--muted);font-size:13px">Turn this in as a single HTML file or zip with images.</div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> • My Ethiopia — built with ♥ for learning
+    </footer>
+  </div>
+
+  <script>
+    // Simple interactive timeline data (editable)
+    const timelineData = [
+      {year:'c.100 AD',title:'Aksum rises',text:'The Kingdom of Aksum becomes a major trading power connecting Africa, Arabia and the Mediterranean.'},
+      {year:'330–340',title:'Christianity adopted',text:'King Ezana converts to Christianity; it becomes a defining religion of the region.'},
+      {year:'12th–15th c.',title:'Medieval Ethiopian Kingdoms',text:'Solomonic dynasty re-establishes rule and builds churches and art that last centuries.'},
+      {year:'1896',title:'Battle of Adwa',text:'Ethiopia defeats Italy at Adwa — a landmark victory against colonization.'},
+      {year:'1935–41',title:'Italian occupation & resistance',text:'Short occupation during Mussolini's rule; strong resistance leads to liberation with Allied help.'},
+      {year:'20th c.',title:'Modernization & change',text:'Ethiopia experiences social, political, and economic change through the century.'}
+    ];
+
+    const list = document.getElementById('timelineList');
+    timelineData.forEach((item,idx)=>{
+      const el = document.createElement('div');
+      el.className = 'timeline-item fade-in';
+      el.style.animationDelay = (idx*80)+'ms';
+      el.innerHTML = `<div class="year">${item.year}</div><div class="meta"><strong>${item.title}</strong><div class="small">${item.text}</div></div>`;
+      list.appendChild(el);
+    });
+
+    // Play timeline: scroll into each item
+    document.getElementById('playTimeline').addEventListener('click', ()=>{
+      const items = document.querySelectorAll('.timeline-item');
+      let i=0;
+      function show(){
+        if(i>=items.length) return;
+        items[i].scrollIntoView({behavior:'smooth',block:'center'});
+        items[i].style.outline = '2px solid rgba(217,119,6,0.16)';
+        setTimeout(()=>{items[i].style.outline='';i++;show();},1200);
+      }
+      show();
+    });
+
+    // Toggle accent color (simple theme change)
+    document.getElementById('toggleTheme').addEventListener('click', ()=>{
+      const root = document.documentElement;
+      const current = getComputedStyle(root).getPropertyValue('--accent').trim();
+      if(current === '#d97706'){
+        root.style.setProperty('--accent','#06b6d4'); // teal
+      } else {
+        root.style.setProperty('--accent','#d97706');
+      }
+    });
+
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Accessibility: allow keyboard focus styling for timeline items
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 't') document.getElementById('playTimeline').focus();
+    });
+  </script>
+</body>
+</html>
